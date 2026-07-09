@@ -1,4 +1,3 @@
-python
 import customtkinter as ctk
 import requests
 from bs4 import BeautifulSoup
